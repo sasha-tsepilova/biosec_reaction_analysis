@@ -1,0 +1,27 @@
+[project]
+name = "biosec-infodemiology"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sasha-tsepilova", email = "diolleksa@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mlx-lm>=0.32.2",
+    "polars>=2.2.0",
+    "pyarrow>=26.0.1",
+    "python-dotenv>=1.2.4",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "telethon>=1.46.0",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+biosec-infodemiology = "biosec_infodemiology:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"

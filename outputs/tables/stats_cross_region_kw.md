@@ -1,0 +1,10 @@
+| analysis_group | metric | regions_tested | n_per_region | h_stat | p_value | sig_05 |
+| --- | --- | --- | --- | --- | --- | --- |
+| vaccine_mention | reactions_per_1k_views | lviv,kyiv,kharkiv | 9,26,29 | 9.75 | 0.0076 | True |
+| vaccine_mention | forwards_per_1k_views | lviv,kyiv,kharkiv | 9,26,29 | 25.724 | 0.0 | True |
+| vaccine_mention | vac_resistance_share | lviv,kyiv,kharkiv | 9,20,29 | 1.186 | 0.5526 | False |
+| vaccine_mention | vac_pro_support_share | lviv,kyiv,kharkiv | 9,20,29 | 4.426 | 0.1094 | False |
+| outbreak_mortality | reactions_per_1k_views | lviv,kyiv,kharkiv | 31,27,36 | 47.541 | 0.0 | True |
+| outbreak_mortality | forwards_per_1k_views | lviv,kyiv,kharkiv | 31,27,36 | 29.507 | 0.0 | True |
+| outbreak_mortality | outbreak_alarm_share | lviv,kyiv,kharkiv | 31,25,36 | 31.338 | 0.0 | True |
+| outbreak_mortality | outbreak_dismissal_share | lviv,kyiv,kharkiv | 31,25,36 | 18.528 | 0.0001 | True |

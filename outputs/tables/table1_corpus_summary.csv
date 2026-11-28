@@ -1,0 +1,10 @@
+region,analysis_group,n_posts,med_views,med_rx_per_1k,med_fwd_per_1k,mean_pos_pct,mean_mock_pct,mean_anger_pct,mean_sad_pct
+kharkiv,baseline,1197,24126,8.61,0.22,31.1,0.0,42.5,24.3
+kharkiv,outbreak_mortality,36,25904,10.88,1.67,9.3,0.0,11.8,74.8
+kharkiv,vaccine_mention,29,23236,8.56,1.13,38.1,0.0,4.0,52.1
+kyiv,baseline,354,1402,8.04,1.6,58.3,4.1,15.0,19.1
+kyiv,outbreak_mortality,27,1247,7.75,5.46,42.3,1.2,4.4,43.0
+kyiv,vaccine_mention,26,1360,8.0,4.38,59.6,2.8,2.6,31.1
+lviv,baseline,316,16718,4.78,0.55,57.1,0.0,20.5,22.3
+lviv,outbreak_mortality,31,18772,4.49,1.96,33.2,0.0,5.1,61.7
+lviv,vaccine_mention,9,16562,4.46,1.52,70.2,0.0,4.2,25.6
